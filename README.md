@@ -22,11 +22,11 @@ This repository documents my BPRO (Business Processes) project, where the object
 - Cost Estimation
 - Order-to-Cash Process
 ---
-# Project Assigment & Strucutre 
-- Step 1 (Product Selection & Research): Initially approached a manufacturing company to obtain product and process data. Due to limited access to detailed information, a Mechanical Office Stapler was selected and researched using multiple sources to develop a realistic manufacturing
+# Project Assignment & Structure 
+- Step 1 (Product Selection & Research): Initially approached a manufacturing company to obtain product and process data. Due to limited access to detailed information, a Mechanical Office Stapler was selected and researched using multiple sources to develop a realistic manufacturing dataset.
 - Step 2 (Data Collection) : Gathered and defined process-related data, including raw materials, procurement information, machinery requirements, machine processing times, material costs, component-level material consumption, and assembly times for semi-finished and finished products.
 - Step 3 (BPMN): Modelled the complete product lifecycle digitally using BPMN, covering procurement, production, assembly, inventory, and sales processes.
-- Step 4 (APplus ERP): : Created master data, bills of materials (BOMs), routings, and production structures. Simulated business processes and analysed production costs within the ERP environment.
+- Step 4 (APplus ERP): Created master data, bills of materials (BOMs), routings, and production structures. Simulated business processes and analysed production costs within the ERP environment.
 - Step 5 (SAP S/4HANA): Recreated the same product data and business processes within SAP S/4HANA, working across MM, PP, WM, and FI modules to execute end-to-end ERP processes.
 
   This project provided practical insight into how manufacturing businesses manage their operations and how ERP systems capture, integrate, and support these processes in a structured digital environment.
@@ -42,7 +42,7 @@ This repository documents my BPRO (Business Processes) project, where the object
 The task was to design a digital schema that outlines every key step in the lifecycle of the product – from procurement of raw materials to final customer delivery.
 
 I used Camunda Modeller to build the BPMN diagram, and I also created a Process Profile (document) that defined all the process inputs, outputs, suppliers, and customers.
-## Breif Overview of the Working 
+## Brief Overview of the Working 
    The BPMN model was developed using Camunda Modeler to represent the complete end-to-end lifecycle of the Mechanical Office Stapler. The process integrates all major business functions, including Customer Management, Sales, Finance, Procurement, Quality Management, Production, Logistics, and Supplier Collaboration.
 
 The process begins when a customer submits a purchase request. The Sales department validates the order and checks product availability. If materials are not available, Procurement initiates the sourcing process by requesting quotations from multiple suppliers, evaluating pricing, lead times, and availability before issuing purchase orders.
@@ -140,7 +140,7 @@ The objective was to create all required master data and execute the complete pr
 | BPW-CAP-4P | Plastic Cap | HALB | PC | 1000 |
 | BPW-BPAD-4P | Bottom Pad | HALB | PC | 1000 |
 | BPW-SPRING-4P | Compression Spring | ROH | PC | 1000 |
-| BPW-CARTON-4P | Carton Box | HALB | PC |  100 |
+| BPW-CARTON-4P | Carton Box | HALB | PC |  1000 |
 | BPW-LABEL-4P | Product Label | HALB | PC | 1000 |
 | BPW-LCS-4P | Low Carbon Steel | ROH | KG | 1000 |
 | BPW-AL-4P | Aluminium Alloy | ROH | KG | 1000 |
@@ -150,7 +150,6 @@ The objective was to create all required master data and execute the complete pr
 | BPW-CARDBRD-4P | Cardboard | ROH | KG | 1000 |
 | BPW-PAPER-4P | Paper | ROH | KG | 1000 |
 | BPW-LDPE-4P | LDPE Plastic Film | ROH | KG | 1000 |
-| BPW-LDPE-4P | LDPE Film | ROK | KG |  1000 |
 
 ## Bill of Materials (BOM)
 | Parent Component  | Sub Component  | Quantity | UoM | Notes|
@@ -258,22 +257,6 @@ A sales pricing condition record was maintained in SAP S/4HANA to support quotat
 |-------------------|---------------------|--------------|---------------------|---------------|------------|----------|-----|-----|------------|----------|
 | 1000 | 00 | BPW-MSTAPLER-4P | Mechanical Office Stapler 4P | PR00 | 15.00 | EUR | 1 | PC | 01.01.2026 | 31.12.2027 |
 
-## Purchasing Information Records
-
-Purchasing information records were maintained in SAP S/4HANA to define the relationship between vendors and materials, including agreed purchasing prices used during procurement and cost calculations.
-
-| Vendor | Material Code | Material Description | Order Quantity | UoM | Net Price (EUR) |
-|---------|--------------|---------------------|---------------|-----|----------------|
-| BPW-V01-4P | BPW-LCS-4P | Low Carbon Steel 4P | 5.000 | KG | 2.55 |
-| BPW-V01-4P | BPW-SS-4P | Stainless Steel 4P | 5.000 | KG | 17.85 |
-| BPW-V02-4P | BPW-AL-4P | Aluminium Alloy 4P | 5.000 | KG | 21.25 |
-| BPW-V03-4P | BPW-ABS-4P | ABS Plastic 4P | 5.000 | KG | 8.20 |
-| BPW-V03-4P | BPW-SBR-4P | Synthetic Rubber 4P | 5.000 | KG | 9.70 |
-| BPW-V04-4P | BPW-CARDBRD-4P | Cardboard 4P | 5.000 | KG | 0.80 |
-| BPW-V04-4P | BPW-PAPER-4P | Paper 4P | 5.000 | KG | 4.65 |
-| BPW-V04-4P | BPW-LDPE-4P | LDPE Plastic Film 4P | 5.000 | KG | 7.15 |
-| BPW-V05-4P | BPW-SPRING-4P | Spring 4P | 2.000 | PC | 1.44 |
-
 ## Purchasing Information Record
 
 A purchasing information record was created in SAP S/4HANA to maintain vendor-specific procurement data for Aluminium Alloy, including supplier assignment, planned delivery time, pricing conditions, and purchasing organization details.
@@ -300,7 +283,7 @@ Sales Orders were created in SAP S/4HANA to simulate customer demand for the Mec
 | Sales Order | Customer | Material | Order Quantity | UoM | Net Value (EUR) |
 |------------|----------|----------|---------------|-----|----------------|
 | 714 | Srushti Raghavendra | BPW-MSTAPLER-4P | 10 | PC | 150.00 |
-| 708 | Ujo Sabu | BPW-MSTAPLER-4P | 10 | PC | 150.00 |
+| 708 | lijo Sabu | BPW-MSTAPLER-4P | 10 | PC | 150.00 |
 | 691 | Jini C Joy | BPW-MSTAPLER-4P | 10 | PC | 150.00 |
 | 649 | Margaret Paul | BPW-MSTAPLER-4P | 10 | PC | 150.00 |
 | 498 | Rohan Jacob | BPW-MSTAPLER-4P | 10 | PC | 150.00 |
