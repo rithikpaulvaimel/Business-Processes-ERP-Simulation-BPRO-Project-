@@ -414,21 +414,6 @@ The inventory overview below shows that the available stock for the project mate
 
 The SAP S/4HANA phase demonstrated the complete execution of an integrated ERP process, covering procurement, production, inventory management, sales, costing, and financial postings. By successfully creating and processing all required master and transactional data, including over **125** production confirmations, the full lifecycle of the Mechanical Office Stapler was validated within SAP.
 
-----
-# License
-
-This repository is shared for viewing and portfolio purposes only.
-
-Copyright © 2026 Rithik Paul Vaimel. All rights reserved.
-
-No copying, reproduction, modification, distribution, or commercial use of the content contained in this repository is permitted without prior written permission.
-
-All SAP system interfaces, outputs, screenshots, and trademarks are the property of SAP SE.
-
-The academic coursework framework and project requirements are associated with Technische Hochschule Würzburg-Schweinfurt (THWS).
-
-Only my own work, including master data creation, BPMN modelling, ERP configuration, analysis, and project documentation, is included here for demonstration and educational purposes.
-
 ---
 # Supporting Documentation 
 [SAP S/4HANA Manufacturing Project _Mechanical Office Stapler.pdf](https://github.com/user-attachments/files/29165966/SAP.S4HANA.Manufacturing.Project._Mechanical.Office.Stapler.pdf)
@@ -436,3 +421,16 @@ Only my own work, including master data creation, BPMN modelling, ERP configurat
 [Process_Profile_Github.pdf](https://github.com/user-attachments/files/29166037/Process_Profile_Github.pdf)
 
 [Process Improvements_Github.pdf](https://github.com/user-attachments/files/29166034/Process.Improvements_Github.pdf)
+
+----
+# License
+
+Copyright (c) 2026 Rithik Paul Vaimel. All Rights Reserved.
+
+This project is provided for viewing purposes only. No permission is granted to copy, modify, or redistribute any part of this repository without explicit written consent from the author.
+![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)
+
+---
+
+
+
